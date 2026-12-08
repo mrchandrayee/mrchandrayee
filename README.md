@@ -26,7 +26,8 @@ At IAPFSAI, we aim to help businesses innovate, automate, optimize, and scale th
   <a href="https://www.linkedin.com/company/iapfsai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Featured-Projects.md" target="_blank"><img src="https://img.shields.io/badge/🌟_Featured_%26_Client_Projects-FFD700?style=for-the-badge&logoColor=black" alt="Featured & Client Projects"/></a>&nbsp;
   <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🤖_AI_%26_Computer_Vision_Projects-412991?style=for-the-badge&logoColor=white" alt="AI & Computer Vision Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_Projects-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_Projects-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md" target="_blank"><img src="https://img.shields.io/badge/✨_UI_Upgrade_Projects_(82)-8B5CF6?style=for-the-badge&logoColor=white" alt="UI Upgrade Projects"/></a>
 </p>
 
 We work across:
@@ -240,6 +241,7 @@ Through our open-source computer vision initiatives, we're also committed to dem
 | 🌟 **Featured & Client Projects** | 47+ live platforms — AI/SaaS, Healthcare, E-Commerce, Enterprise & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Featured-Projects.md) |
 | 🤖 **AI & Computer Vision Projects** | 85+ projects — Safety, ALPR, Face Recognition, Drones, OCR, Counting & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md) |
 | 🎨 **Frontend Projects (HTML/CSS/JS)** | 34 projects — Buttons, Dashboards, Login Pages, E-Commerce, Galleries & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md) |
+| ✨ **UI Upgrade Projects** | 82 premium UI components — Buttons, Cards, Forms, Navigation, Modals & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md) |
 | 🔍 **All Repositories** | Complete list of all public repositories | [🔗 View All](https://github.com/mrchandrayee?tab=repositories) |
 
 ---
