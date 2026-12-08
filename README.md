@@ -5,24 +5,6 @@
 
 ---
 
-## 🗂 Project Index — 835 Repositories
-
-> Browse all projects by category. Every repository is open to explore — built and maintained by [@mrchandrayee](https://github.com/mrchandrayee) under [IAPFSAI Technologies Private Limited](https://iapfsai.com).
-
-| Category | Repos | What's Inside | Index |
-|----------|------:|---------------|-------|
-| 🎨 **Frontend HTML · CSS · JavaScript** | 461 | Animations, UI components, games, tools — pure vanilla | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md) |
-| ✨ **UI Upgrade Components** | 76 | Basic → Premium UI upgrades, all live on GitHub Pages | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md) |
-| 👁 **Computer Vision & ALPR** | 93 | Object detection, face recognition, drones, safety, OCR | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md) |
-| 🤖 **Agentic AI & Machine Learning** | 44 | LLM agents, RAG, NLP, AI automation, multi-agent systems | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-ML-Index.md) |
-| 🚀 **SaaS, ERP & Full-Stack Platforms** | 73 | Healthcare, real estate, e-commerce, HR, marketplace apps | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/SaaS-Platforms-Index.md) |
-| ⚛️ **React, Next.js & TypeScript** | 23 | Modern web apps with TypeScript, Tailwind & Next.js | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/React-NextJS-Index.md) |
-| 📊 **Data Science & Analytics** | 28 | Kaggle competitions, ML notebooks, forecasting, statistics | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Data-Science-Index.md) |
-| ⚙️ **DevOps, APIs & Tools** | 37 | APIs, automation scripts, CLI tools, integrations | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/DevOps-Tools-Index.md) |
-| 🔍 **All Repositories** | 837 | Complete list | [🔗 Browse All](https://github.com/mrchandrayee?tab=repositories) |
-
----
-
 ## About Me
 
 I am the Director of **IAPFSAI Technologies Private Limited**, where we build intelligent, scalable, and business-driven technology solutions through AI, Agentic AI, full-stack engineering, and modern software architecture.
@@ -37,12 +19,21 @@ With **10+ years of experience** in software development, system architecture, a
 
 <p>
   <a href="https://iapfsai.com" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Website"/></a>&nbsp;
-  <a href="https://www.linkedin.com/company/iapfsai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_(461)-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md" target="_blank"><img src="https://img.shields.io/badge/✨_UI_Upgrades_(76)-8B5CF6?style=for-the-badge&logoColor=white" alt="UI Upgrade Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/👁_Computer_Vision_(93)-412991?style=for-the-badge&logoColor=white" alt="Computer Vision"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-ML-Index.md" target="_blank"><img src="https://img.shields.io/badge/🤖_Agentic_AI_(44)-0EA5E9?style=for-the-badge&logoColor=white" alt="AI & ML"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/SaaS-Platforms-Index.md" target="_blank"><img src="https://img.shields.io/badge/🚀_SaaS_Platforms_(73)-10B981?style=for-the-badge&logoColor=white" alt="SaaS Platforms"/></a>
+  <a href="https://www.linkedin.com/company/iapfsai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
+
+**🗂 Project Indexes — Browse by Category**
+
+<p>
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_HTML·CSS·JS-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md" target="_blank"><img src="https://img.shields.io/badge/✨_UI_Upgrade_Components-8B5CF6?style=for-the-badge&logoColor=white" alt="UI Upgrade Projects"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/👁_Computer_Vision_&_ALPR-412991?style=for-the-badge&logoColor=white" alt="Computer Vision"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-ML-Index.md" target="_blank"><img src="https://img.shields.io/badge/🤖_Agentic_AI_&_ML-0EA5E9?style=for-the-badge&logoColor=white" alt="Agentic AI & ML"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/SaaS-Platforms-Index.md" target="_blank"><img src="https://img.shields.io/badge/🚀_SaaS_&_Full--Stack_Platforms-10B981?style=for-the-badge&logoColor=white" alt="SaaS Platforms"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/React-NextJS-Index.md" target="_blank"><img src="https://img.shields.io/badge/⚛️_React_&_Next.js-61DAFB?style=for-the-badge&logoColor=black" alt="React & Next.js"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Data-Science-Index.md" target="_blank"><img src="https://img.shields.io/badge/📊_Data_Science_&_Analytics-F59E0B?style=for-the-badge&logoColor=white" alt="Data Science"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/DevOps-Tools-Index.md" target="_blank"><img src="https://img.shields.io/badge/⚙️_DevOps_&_Tools-6B7280?style=for-the-badge&logoColor=white" alt="DevOps & Tools"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/🔍_All_837_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"/></a>
 </p>
 
 ---
