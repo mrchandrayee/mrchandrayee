@@ -1,7 +1,25 @@
 # Chand Rayee
 **Director @ IAPFSAI Technologies Private Limited | AI & Agentic AI | SaaS & GaaS Platforms | Full-Stack & Cloud Architecture**
 
-📍 Bengaluru, India
+📍 Bengaluru, India &nbsp;·&nbsp; 🌐 [iapfsai.com](https://iapfsai.com) &nbsp;·&nbsp; 🤝 [Connect on LinkedIn](https://www.linkedin.com/in/mrchandrayee)
+
+---
+
+## 🗂 Project Index — 835 Repositories
+
+> Browse all projects by category. Every repository is open to explore — built and maintained by [@mrchandrayee](https://github.com/mrchandrayee) under [IAPFSAI Technologies Private Limited](https://iapfsai.com).
+
+| Category | Repos | What's Inside | Index |
+|----------|------:|---------------|-------|
+| 🎨 **Frontend HTML · CSS · JavaScript** | 461 | Animations, UI components, games, tools — pure vanilla | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md) |
+| ✨ **UI Upgrade Components** | 76 | Basic → Premium UI upgrades, all live on GitHub Pages | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md) |
+| 👁 **Computer Vision & ALPR** | 93 | Object detection, face recognition, drones, safety, OCR | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md) |
+| 🤖 **Agentic AI & Machine Learning** | 44 | LLM agents, RAG, NLP, AI automation, multi-agent systems | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-ML-Index.md) |
+| 🚀 **SaaS, ERP & Full-Stack Platforms** | 73 | Healthcare, real estate, e-commerce, HR, marketplace apps | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/SaaS-Platforms-Index.md) |
+| ⚛️ **React, Next.js & TypeScript** | 23 | Modern web apps with TypeScript, Tailwind & Next.js | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/React-NextJS-Index.md) |
+| 📊 **Data Science & Analytics** | 28 | Kaggle competitions, ML notebooks, forecasting, statistics | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Data-Science-Index.md) |
+| ⚙️ **DevOps, APIs & Tools** | 37 | APIs, automation scripts, CLI tools, integrations | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/DevOps-Tools-Index.md) |
+| 🔍 **All Repositories** | 837 | Complete list | [🔗 Browse All](https://github.com/mrchandrayee?tab=repositories) |
 
 ---
 
@@ -10,10 +28,6 @@
 I am the Director of **IAPFSAI Technologies Private Limited**, where we build intelligent, scalable, and business-driven technology solutions through AI, Agentic AI, full-stack engineering, and modern software architecture.
 
 With **10+ years of experience** in software development, system architecture, and technology engineering, I work across AI innovation, software engineering, and business transformation.
-
-Our focus is to connect artificial intelligence with real-world business operations through intelligent platforms, autonomous workflows, AI-powered applications, and scalable digital infrastructure.
-
-At IAPFSAI, we aim to help businesses innovate, automate, optimize, and scale through practical technology solutions.
 
 ---
 
@@ -24,19 +38,12 @@ At IAPFSAI, we aim to help businesses innovate, automate, optimize, and scale th
 <p>
   <a href="https://iapfsai.com" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Website"/></a>&nbsp;
   <a href="https://www.linkedin.com/company/iapfsai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Featured-Projects.md" target="_blank"><img src="https://img.shields.io/badge/🌟_Featured_%26_Client_Projects-FFD700?style=for-the-badge&logoColor=black" alt="Featured & Client Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🤖_AI_%26_Computer_Vision_Projects-412991?style=for-the-badge&logoColor=white" alt="AI & Computer Vision Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_Projects-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>&nbsp;
-  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md" target="_blank"><img src="https://img.shields.io/badge/✨_UI_Upgrade_Projects_(82)-8B5CF6?style=for-the-badge&logoColor=white" alt="UI Upgrade Projects"/></a>
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/🎨_Frontend_(461)-E4405F?style=for-the-badge&logoColor=white" alt="Frontend Projects"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md" target="_blank"><img src="https://img.shields.io/badge/✨_UI_Upgrades_(76)-8B5CF6?style=for-the-badge&logoColor=white" alt="UI Upgrade Projects"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md" target="_blank"><img src="https://img.shields.io/badge/👁_Computer_Vision_(93)-412991?style=for-the-badge&logoColor=white" alt="Computer Vision"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-ML-Index.md" target="_blank"><img src="https://img.shields.io/badge/🤖_Agentic_AI_(44)-0EA5E9?style=for-the-badge&logoColor=white" alt="AI & ML"/></a>&nbsp;
+  <a href="https://github.com/mrchandrayee/mrchandrayee/blob/main/SaaS-Platforms-Index.md" target="_blank"><img src="https://img.shields.io/badge/🚀_SaaS_Platforms_(73)-10B981?style=for-the-badge&logoColor=white" alt="SaaS Platforms"/></a>
 </p>
-
-We work across:
-- **Agentic AI & Automation:** AI agents, multi-agent systems, autonomous workflows, and business process automation.
-- **AI-Powered Platforms:** LLM integrations, RAG systems, conversational AI, intelligent assistants, and enterprise AI applications.
-- **SaaS & GaaS Platforms:** Scalable software products, AI-as-a-Service solutions, subscription platforms, and digital ecosystems.
-- **Full-Stack Product Engineering:** Web applications, enterprise platforms, backend systems, APIs, and custom software.
-- **Cloud & Infrastructure:** Cloud architecture, DevOps, CI/CD, containerization, deployment, security, and performance optimization.
-- **Digital Transformation:** Technology solutions that streamline operations and improve business efficiency.
 
 ---
 
@@ -54,57 +61,28 @@ We work across:
 - Django, FastAPI, and Node.js backend systems.
 - REST APIs, GraphQL integrations, and secure services.
 - Enterprise dashboards, admin portals, and business applications.
-- Performance-focused and maintainable application architecture.
 
 ### 🧩 SaaS, ERP & Marketplace Platforms
 - Multi-tenant SaaS architecture and subscription systems.
 - ERP, HRMS, CRM, billing, and operational workflows.
 - B2B, C2C, and multivendor marketplace platforms.
-- Authentication, RBAC, approval, and access-control systems.
 - Payments, credits, invoicing, and monetization workflows.
 
-### 🔌 API Development & Integrations
-- Secure APIs and backend validation.
-- Payment gateways, subscriptions, and billing integrations.
-- Webhooks, background jobs, and asynchronous processing.
-- Third-party services, AI models, and platform integrations.
+### 👁 Computer Vision & AI
+- Real-time object detection, ALPR, and face recognition.
+- Drone surveillance, safety monitoring, and crowd analytics.
+- OCR, document intelligence, and industrial automation.
 
-### ☁ Cloud, Infrastructure & DevOps
-- AWS and cloud-native deployments.
-- Docker and containerized services.
-- CI/CD pipelines with GitHub Actions.
-- Monitoring, logging, backups, and cost optimization.
-- Secure, reliable, and scalable deployment architecture.
-
-### 🔐 Security & Reliability
-- Authentication and authorization.
-- Backend-enforced business rules.
-- Data integrity and fault-tolerant workflows.
-- Secure API and database architecture.
-- Production stability and long-term maintainability.
+### 🎨 Frontend & UI Engineering
+- 461+ pure HTML/CSS/JavaScript projects — no frameworks.
+- 76 premium UI component upgrades with live demos.
+- Animations, microinteractions, and creative UI patterns.
 
 ---
 
-
----
-
-## My Role & Engineering Approach
-
-With 10+ years of experience, I bring an engineering-first and business-oriented approach to technology delivery.
-
-- Translating business requirements into practical solutions.
-- Designing scalable software and AI architectures.
-- Integrating intelligent automation into business workflows.
-- Leading product engineering from architecture to deployment.
-- Building secure, maintainable, production-ready systems.
-- Establishing technology foundations for long-term growth.
-
----
-
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 **AI & Machine Learning**
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
@@ -116,7 +94,6 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
 </p>
 
 **Frontend**
-
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
@@ -128,7 +105,6 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
 </p>
 
 **Backend**
-
 <p>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
@@ -139,7 +115,6 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
 </p>
 
 **Cloud & DevOps**
-
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
@@ -149,7 +124,6 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
 </p>
 
 **Databases**
-
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -157,19 +131,6 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
-
-## Engineering Principles
-
-- Build reliable, production-ready systems.
-- Keep architecture scalable, simple, and maintainable.
-- Enforce business rules at the backend.
-- Prioritize security, performance, and data integrity.
-- Align technical decisions with business goals.
-- Communicate clearly and document decisions.
-- Focus on solutions that create practical business value.
-
----
-
 
 ---
 
@@ -181,30 +142,20 @@ With 10+ years of experience, I bring an engineering-first and business-oriented
   <img src="https://img.shields.io/badge/💳_FinTech_&_Billing-1DBF73?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/🏠_Real_Estate-E63946?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/🛒_E--Commerce_&_Marketplaces-FF9F1C?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/✈️_Travel_&_Hospitality-023E8A?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/✈_Travel_&_Hospitality-023E8A?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/🎓_Education_&_Training-6A0572?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/🏛️_Government_&_Public_Services-2D6A4F?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/🏛_Government_&_Public_Services-2D6A4F?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/🌾_Agriculture-70C1B3?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/🏆_Sports_&_Analytics-C9B1FF?style=for-the-badge&logoColor=black"/>
   <img src="https://img.shields.io/badge/🏢_Enterprise_Operations-343A40?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/📺_Digital_Media-E63946?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/📷_Computer_Vision_&_Surveillance-1B4332?style=for-the-badge&logoColor=white"/>
 </p>
-
-## Our Vision
-
-At IAPFSAI Technologies, we believe the future belongs to businesses that combine human intelligence, artificial intelligence, and scalable technology infrastructure.
-
-We aim to build intelligent digital systems that help businesses innovate, automate, optimize, and scale for the next generation of AI-driven operations.
-
-Through our open-source computer vision initiatives, we're also committed to democratizing AI technology — making powerful tools accessible to everyone, not just enterprises with large budgets.
 
 ---
 
 ## Connect
 
 ### 👤 Chand Rayee
-
 <p>
   <a href="https://chandrayee.me" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/mrchandrayee" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
@@ -215,7 +166,6 @@ Through our open-source computer vision initiatives, we're also committed to dem
 </p>
 
 ### 🏢 IAPFSAI Technologies
-
 <p>
   <a href="https://iapfsai.com" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Website"/></a>&nbsp;
   <a href="https://www.linkedin.com/company/iapfsai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
@@ -225,27 +175,8 @@ Through our open-source computer vision initiatives, we're also committed to dem
   <a href="https://x.com/iapfsai" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
-### 🚀 ResumeCareerAI
-
-<p>
-  <a href="https://resumecareerai.com" target="_blank"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Website"/></a>&nbsp;
-  <a href="https://www.linkedin.com/company/resumecareerai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://www.instagram.com/resumecareerai" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>&nbsp;
-  <a href="https://www.facebook.com/resumecareerai" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-</p>
-
----
-
-| Index | Description | View |
-|-------|-------------|------|
-| 🌟 **Featured & Client Projects** | 47+ live platforms — AI/SaaS, Healthcare, E-Commerce, Enterprise & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Featured-Projects.md) |
-| 🤖 **AI & Computer Vision Projects** | 85+ projects — Safety, ALPR, Face Recognition, Drones, OCR, Counting & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/AI-CV-Projects-Index.md) |
-| 🎨 **Frontend Projects (HTML/CSS/JS)** | 34 projects — Buttons, Dashboards, Login Pages, E-Commerce, Galleries & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/Frontend-Projects-Index.md) |
-| ✨ **UI Upgrade Projects** | 82 premium UI components — Buttons, Cards, Forms, Navigation, Modals & more | [📄 View Index](https://github.com/mrchandrayee/mrchandrayee/blob/main/UI-Upgrade-Index.md) |
-| 🔍 **All Repositories** | Complete list of all public repositories | [🔗 View All](https://github.com/mrchandrayee?tab=repositories) |
-
 ---
 
 **Building Intelligent Systems. Engineering Scalable Platforms. Enabling AI-Driven Businesses.**
 
-**Open Source: Making AI Accessible to Everyone.**
+*© IAPFSAI Technologies Private Limited. All rights reserved. · [iapfsai.com](https://iapfsai.com)*
