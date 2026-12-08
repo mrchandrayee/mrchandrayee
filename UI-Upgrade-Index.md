@@ -167,16 +167,6 @@ Each project shows a **Basic vs Premium** UI side-by-side — built with pure **
 
 ---
 
-## Stats
-
-| Stat | Count |
-|------|-------|
-| 🗂 Total Projects | 82 |
-| 🎨 Categories | 10 |
-| 🌐 Live on GitHub Pages | 82 |
-| 🏷 SEO Topics per Repo | 10–13 |
-| ⚙ Dependencies | Zero |
-
 ---
 
 *All projects — pure HTML · CSS · JavaScript. No frameworks, no build tools, no dependencies.*
