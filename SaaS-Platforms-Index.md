@@ -1,5 +1,5 @@
 # 🚀 SaaS, ERP & Full-Stack Platforms
-A curated index of **73 full-stack platforms** — SaaS products, ERP systems, marketplaces, healthcare, real estate & enterprise apps.
+A curated index of **72 full-stack platforms** — SaaS products, ERP systems, marketplaces, healthcare, real estate & enterprise apps.
 > All projects by [@mrchandrayee](https://github.com/mrchandrayee) · © [IAPFSAI Technologies Private Limited](https://iapfsai.com)
 
 ---
@@ -9,8 +9,7 @@ A curated index of **73 full-stack platforms** — SaaS products, ERP systems, m
 | 2 | [multivendor-ecommerce](https://github.com/mrchandrayee/multivendor-ecommerce) | Multivendor Ecommerce | — |
 | 3 | [admin-dashboard](https://github.com/mrchandrayee/admin-dashboard) | Admin Dashboard | — |
 | 4 | [AI-Short-Video-Generator-SaaS-with-NextJs-TypeScript](https://github.com/mrchandrayee/AI-Short-Video-Generator-SaaS-with-NextJs-TypeScript) | Ai Short Video Generator Saas With Nextjs Typescript | — |
-| 5 | [userdashboard](https://github.com/mrchandrayee/userdashboard) | React/Vite creative UI project with animations. | — |
-| 6 | [userdashboard-1](https://github.com/mrchandrayee/userdashboard-1) | React/Vite creative UI project with animations. | — |
+| 5 | [userdashboard](https://github.com/mrchandrayee/userdashboard) | React/Vite creative UI project with animations. | [🔗 Live](https://mrchandrayee.github.io/userdashboard/) |
 | 7 | [bramble-operations-dashboard](https://github.com/mrchandrayee/bramble-operations-dashboard) | Operations Dashboard — React frontend project. | — |
 | 8 | [dormer-smart-home-dashboard](https://github.com/mrchandrayee/dormer-smart-home-dashboard) | Smart Home Automation Dashboard — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/dormer-smart-home-dashboard/) |
 | 9 | [AI-Workflow-Business-Automation-Platform](https://github.com/mrchandrayee/AI-Workflow-Business-Automation-Platform) | featuring visual workflow builder, dashboard, integrations, and team management. | — |
@@ -80,6 +79,6 @@ A curated index of **73 full-stack platforms** — SaaS products, ERP systems, m
 | 73 | [english_learning_app](https://github.com/mrchandrayee/english_learning_app) | English Learning App | — |
 
 ---
-*73 repositories · © [IAPFSAI Technologies Private Limited](https://iapfsai.com) · All rights reserved.*
+*72 repositories · © [IAPFSAI Technologies Private Limited](https://iapfsai.com) · All rights reserved.*
 
 *[← Back to Profile](https://github.com/mrchandrayee/mrchandrayee)*
