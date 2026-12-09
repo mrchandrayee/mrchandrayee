@@ -1,6 +1,6 @@
 # 🚀 SaaS, ERP & Full-Stack Platforms
-A curated index of **72 full-stack platforms** — SaaS products, ERP systems, marketplaces, healthcare, real estate & enterprise apps.
-> All projects by [@mrchandrayee](https://github.com/mrchandrayee) · © [IAPFSAI Technologies Private Limited](https://iapfsai.com)
+A curated index of **85 platforms and product experiences** — SaaS applications, intelligent tools, commerce experiences, business workspaces and enterprise solutions.
+> Projects and product concepts by [@mrchandrayee](https://github.com/mrchandrayee) · © [IAPFSAI Technologies Private Limited](https://iapfsai.com)
 
 ---
 | # | Repository | Description | Live Demo |
@@ -77,8 +77,21 @@ A curated index of **72 full-stack platforms** — SaaS products, ERP systems, m
 | 70 | [Chatapp-using-Django](https://github.com/mrchandrayee/Chatapp-using-Django) | Chatapp Using Django | — |
 | 71 | [mobile-social-navigation](https://github.com/mrchandrayee/mobile-social-navigation) | HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/mobile-social-navigation/) |
 | 72 | [english_learning_app](https://github.com/mrchandrayee/english_learning_app) | English Learning App | — |
+| Pikatrading | [Pikatrading](https://github.com/mrchandrayee/Pikatrading) | Pikatrading | [🔗 Live](https://mrchandrayee.github.io/Pikatrading/) |
+| AI-ResumeAnalyzer | [AI-ResumeAnalyzer](https://github.com/mrchandrayee/AI-ResumeAnalyzer) | Ai Resumeanalyzer | [🔗 Live](https://mrchandrayee.github.io/AI-ResumeAnalyzer/) |
+| Restaurant-Recommender-AI | [Restaurant-Recommender-AI](https://github.com/mrchandrayee/Restaurant-Recommender-AI) | Restaurant Recommender Ai | [🔗 Live](https://mrchandrayee.github.io/Restaurant-Recommender-AI/) |
+| vanta-headphones-website | [vanta-headphones-website](https://github.com/mrchandrayee/vanta-headphones-website) | 🎧 Premium headphones product landing page (VANTA Pro) with immersive dark design & animate | [🔗 Live](https://mrchandrayee.github.io/vanta-headphones-website/) |
+| Musaffi | [Musaffi](https://github.com/mrchandrayee/Musaffi) | A learning-first wellbeing website. Explore wellness education, product knowledge and busi | [🔗 Live](https://mrchandrayee.github.io/Musaffi/) |
+| vanta-pro-headphones | [vanta-pro-headphones](https://github.com/mrchandrayee/vanta-pro-headphones) | Premium Headphones Landing Page — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/vanta-pro-headphones/) |
+| until-property-workspace | [until-property-workspace](https://github.com/mrchandrayee/until-property-workspace) | Property Workspace — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/until-property-workspace/) |
+| strada-luxury-car-rental | [strada-luxury-car-rental](https://github.com/mrchandrayee/strada-luxury-car-rental) | Luxury Car Rental Website — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/strada-luxury-car-rental/) |
+| sorrell-botanical-skincare | [sorrell-botanical-skincare](https://github.com/mrchandrayee/sorrell-botanical-skincare) | Botanical Skincare Storefront — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/sorrell-botanical-skincare/) |
+| solum-outdoor-ecommerce | [solum-outdoor-ecommerce](https://github.com/mrchandrayee/solum-outdoor-ecommerce) | Outdoor Apparel E-commerce — E-Commerce UI creative UI project. | [🔗 Live](https://mrchandrayee.github.io/solum-outdoor-ecommerce/) |
+| raye-fashion-commerce | [raye-fashion-commerce](https://github.com/mrchandrayee/raye-fashion-commerce) | Fashion Commerce Storefront — E-Commerce UI creative UI project. | [🔗 Live](https://mrchandrayee.github.io/raye-fashion-commerce/) |
+| pane-productivity-workspace | [pane-productivity-workspace](https://github.com/mrchandrayee/pane-productivity-workspace) | Focus & Team Productivity Workspace — HTML/CSS/JS creative UI project. | [🔗 Live](https://mrchandrayee.github.io/pane-productivity-workspace/) |
+| norda-furniture-store | [norda-furniture-store](https://github.com/mrchandrayee/norda-furniture-store) | Well Considered Home — E-Commerce UI creative UI project. | [🔗 Live](https://mrchandrayee.github.io/norda-furniture-store/) |
 
 ---
-*72 repositories · © [IAPFSAI Technologies Private Limited](https://iapfsai.com) · All rights reserved.*
+*85 repositories · © [IAPFSAI Technologies Private Limited](https://iapfsai.com) · All rights reserved.*
 
 *[← Back to Profile](https://github.com/mrchandrayee/mrchandrayee)*
